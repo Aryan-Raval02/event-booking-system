@@ -4,12 +4,19 @@ A full-stack **Event Ticket Booking System** built with **Node.js, TypeScript, E
 
 ---
 
-## Repositories
+## Live Deployment & Repositories
 
-| Component | Repository URL | Stack |
-| :--- | :--- | :--- |
-| **Backend API** | https://github.com/Aryan-Raval02/event-booking-backend | Node.js, TypeScript, Express, Prisma, SQLite, JWT, Zod, Vitest |
-| **Frontend SPA** | https://github.com/Aryan-Raval02/event-booking-frontend | React 19, TypeScript, Vite, Tailwind CSS v4, React Router, Vitest |
+| Component | Live URL | Repository URL | Hosting |
+| :--- | :--- | :--- | :--- |
+| **Frontend SPA** | https://events.aryanraval.pro | https://github.com/Aryan-Raval02/event-booking-frontend | Cloudflare Pages |
+| **Backend API** | https://api-events.aryanraval.pro | https://github.com/Aryan-Raval02/event-booking-backend | Render |
+| **Main Overview Repo** | — | https://github.com/Aryan-Raval02/event-booking-system | GitHub |
+
+- **API Health Check**: https://api-events.aryanraval.pro/api/health
+- **Demo Accounts on Live App**:
+  - **Admin**: `admin@eventbook.local` / `AdminPassword123!`
+  - **Standard User**: `alex@eventbook.local` / `UserPassword123!`
+  *(Note: On Render's free tier, the initial request after idle sleep may take ~30–50s to wake the service.)*
 
 > This main repository serves as the unified architectural overview and entry point linking both standalone Backend and Frontend repositories, complete with test results, screenshots, and AI usage documentation.
 
